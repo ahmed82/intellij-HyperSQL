@@ -1,4 +1,9 @@
 package com.troam.intellijmaven.repository;
 
-public class UserRepository {
+import com.troam.intellijmaven.model.User;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UserRepository extends JpaRepository<User, Long> {
 }
+
+
